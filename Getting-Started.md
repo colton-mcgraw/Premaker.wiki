@@ -19,3 +19,7 @@
     </tbody>
 </table>
 <hr />
+<h2>Settings</h2>
+<ul>
+    <li>You can provide arguments to Premake5 though the extensions settings. <strong>Tools &gt; Options &gt; VSPremake</strong></li>
+</ul>
